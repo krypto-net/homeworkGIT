@@ -1,0 +1,16 @@
+export const credentials = {
+  standard_user: {
+    username: 'standard_user',
+    password: 'secret_sauce'
+  },
+  locked_user: {
+    username: 'locked_out_user',
+    password: 'secret_sauce'
+  },
+  invalid_user: {
+    username: 'wrong_user',
+    password: 'wrong_password'
+  }
+};
+
+export default credentials;

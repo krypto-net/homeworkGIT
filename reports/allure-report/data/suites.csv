@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9580","should sort products by name (A to Z)","Sorting Scenario","2026-07-07","passed","2026-07-07","","","",""
+"","7830","should show error message with invalid credentials","Login Scenario","2026-07-07","passed","2026-07-07","","","",""
+"","7909","should login successfully with valid credentials","Login Scenario","2026-07-07","passed","2026-07-07","","","",""
+"","9155","should sort products by price (low to high)","Sorting Scenario","2026-07-07","passed","2026-07-07","","","",""
+"","722","""after each"" hook for Login Scenario","","2026-07-07","broken","2026-07-07","","","",""
+"","9108","should logout successfully","Logout Scenario","2026-07-07","passed","2026-07-07","","","",""
